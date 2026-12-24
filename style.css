@@ -1,0 +1,5 @@
+body { max-width: 42rem; margin: 0 auto; padding: 1.5rem 1.25rem 4rem; font: 1.0625rem/1.6 system-ui, sans-serif; color: #2a2238; background: #fffdf6; }
+h1 { line-height: 1.2; margin: 0 0 .5rem; } h2 { margin-top: 2.25rem; } a { color: #0d6262; } hr { margin: 3rem 0; border: 0; border-top: 2px solid currentColor; opacity: .2; }
+header { display: flex; gap: 1.25rem; align-items: center; } header p { margin: 0; } header img { flex: none; image-rendering: pixelated; } nav { margin: 1.25rem 0; } nav a { display: inline-block; margin-right: 1rem; padding: .4rem 0; }
+@media (max-width: 30rem) { header { align-items: flex-start; } header img { width: 64px; height: 64px; } }
+@media (prefers-color-scheme: dark) { body { color: #f3ecd9; background: #1d1829; } a { color: #7fd6cf; } }
